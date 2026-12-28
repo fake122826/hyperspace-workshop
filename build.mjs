@@ -1,0 +1,14 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {build} from 'esbuild';
+const bundle=await build({entryPoints:['app.mjs'],bundle:true,format:'iife',target:'es2020',write:false,minify:true,legalComments:'inline'});
+const license=await fs.readFile('node_modules/three/LICENSE','utf8');
+const html=await fs.readFile('index.template.html','utf8');
+await fs.mkdir('dist',{recursive:true});
+if(!html.includes('/*__BUNDLE__*/'))throw Error('bundle marker missing');
+const js=bundle.outputFiles[0].text.replace(/<\/script/gi,'<\\/script');
+await fs.writeFile('dist/Hyperspace.html',html.replace('/*__BUNDLE__*/',()=> '/* Three.js license:\n'+license.replace(/\*\//g,'* /')+'\n*/\n'+js),'utf8');
+await fs.mkdir('licenses',{recursive:true});
+await fs.copyFile('node_modules/three/LICENSE','licenses/THREE-LICENSE.txt');
+await fs.copyFile('node_modules/esbuild/LICENSE.md','licenses/ESBUILD-LICENSE.md');
+console.log('BUILT', (await fs.stat('dist/Hyperspace.html')).size,'bytes');

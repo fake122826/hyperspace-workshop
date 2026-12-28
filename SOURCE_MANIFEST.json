@@ -1,0 +1,23 @@
+{
+  ".gitignore": "010efa8374f6e126142f7943540c5078b54ff69ca6b0d17262720042a98a0c32",
+  "AGENTS.md": "9ba0f0a4af4a1a724940aff34780e2dc2bc1e5bd9fac2b1f26b0bcd914da211b",
+  "DISCLAIMER.md": "1093ba7174420f86c1b910196f968cf9e60c58754726631f950515c87dea6a84",
+  "LICENSE": "84711c3a014e01e5ee79c8b52d31880c5a7d27bfec679f88c059b0fbce559c32",
+  "PROGRESS.md": "964fc6295f70ea246061e6ec5852150dbecf1f64372f6da44ba56e14c293b36d",
+  "README.md": "da37147e91c8976881e199921d830b1137e61f56a0a1e72b2c23c36de6f137f4",
+  "THIRD_PARTY.md": "fe9cf694fc278cfe976294b9d1f8cb580696c1f16076d35b74c392115948ad2d",
+  "app.mjs": "f7cfb553bd705203ce0b612d3ed80e6e062979fa17fe22c2d1cde5f91c78e70d",
+  "build.mjs": "ba82337964ce1023629fc99c4a4641193e39cd5a3ae3646236818bcc4ff5b1aa",
+  "core.mjs": "af26eb6ec086ecffba8af2d72c0f3d8aee638e03119e697df4f9f10fe5c18b6d",
+  "dist/Hyperspace.html": "e4391191d60468e73e4c0c4b1760e49db1c9265f80f45171a14a84e72fed0006",
+  "docs/preview.png": "fea504ea4f6634e1f5b14154a76aa851bde6a086f72166c37b47aa5d376e854a",
+  "index.template.html": "f2ae8b77b7774e62fa819a59f5d6783ebd510af38b5930edbda82ea1396b3674",
+  "licenses/ESBUILD-LICENSE.md": "b40ec5baec7bb34fa5b1c09521fa3cd52d5fad7adafed74932a2010d3612a681",
+  "licenses/PLAYWRIGHT-CORE-LICENSE.txt": "45873d00a0dd243596deb4aa23b2493b3d1f0671921bf2538ea431d7380220eb",
+  "licenses/PLAYWRIGHT-LICENSE.txt": "45873d00a0dd243596deb4aa23b2493b3d1f0671921bf2538ea431d7380220eb",
+  "licenses/THREE-LICENSE.txt": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+  "package-lock.json": "dae9603913d2fd9e49b66196aad080a856bc856a95b09686910d627ffcd0cbe3",
+  "package.json": "b5e9cc250ad48d779b98c864e9c63e01b70ecc34dd7ea1ffb4b9f9a83c4dd8c6",
+  "tests/math.test.mjs": "336b9a743b9d506571cb39fc0842f72f6f2641fe43b8dc9ea30070f665cf4119",
+  "tests/ui.test.mjs": "d89f0e826588af5ed652931bd73f0d31d349a522a054c728a43d492bb4398611"
+}
